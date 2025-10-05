@@ -150,3 +150,15 @@ form {
     opacity: 1;
   }
 }
+.resume-card {
+  position: relative;
+}
+
+.resume-card:hover .delete-btn {
+  opacity: 1;
+}
+
+.delete-btn {
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+}
